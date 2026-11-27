@@ -1,6 +1,6 @@
 Playwright Project - Singlish to Sinhala Translation
 
-Student Name: K.L.Nipuni Prabodhya
+Student Name: Nipuni Prabodhya
 Assignment: ITPM Assignment 1 - Y3S1
 
 Installed on the system: Node.js , npm 
